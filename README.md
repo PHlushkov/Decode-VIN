@@ -2,9 +2,10 @@
 
 SPA для розшифровки автомобільних VIN-кодів через відкрите API [NHTSA vPIC](https://vpic.nhtsa.dot.gov/api/).
 
-## Demo
+## Посилання
 
-🚀 **Live:** _додайте посилання після деплою (Vercel / Netlify / GitHub Pages)_
+- **Repository:** [https://github.com/PHlushkov/Decode-VIN](https://github.com/PHlushkov/Decode-VIN)
+- **Live demo:** [https://decode-vin-kappa.vercel.app/](https://decode-vin-kappa.vercel.app/)
 
 ## Функціонал
 
@@ -46,8 +47,8 @@ SPA для розшифровки автомобільних VIN-кодів че
 
 ```bash
 # 1. Клонувати репозиторій
-git clone <repository-url>
-cd abp-car
+git clone https://github.com/PHlushkov/Decode-VIN.git
+cd Decode-VIN
 
 # 2. Встановити залежності
 npm install
@@ -94,7 +95,12 @@ npm run format:check  # перевірка форматування
 
 ```text
 src/
-  components/     # UI та feature-компоненти
+  components/
+    ui/           # компоненти shadcn/ui (лише потрібні: button, input, label)
+    layout/       # layout застосунку
+    shared/       # спільні UI-блоки
+    vin/          # feature-компоненти decode VIN
+    variables/    # feature-компоненти variables
   constants/      # routes, storage, pagination
   lib/api/        # config, types, services, queries
   pages/          # сторінки застосунку
