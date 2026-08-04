@@ -1,4 +1,4 @@
-import { Route, Routes } from 'react-router-dom'
+import { Navigate, Route, Routes } from 'react-router-dom'
 import { AppLayout } from '@/components/layout/AppLayout'
 import { PATH } from '@/constants/Routes'
 import { HomePage } from '@/pages/HomePage'
@@ -14,6 +14,7 @@ const App = () => (
         <Route path={PATH.VARIABLES} element={<VariablesPage />} />
         <Route path={PATH.VARIABLE_DETAILS} element={<VariableDetailsPage />} />
       </Route>
+      <Route path={PATH.ANY} element={<Navigate to={PATH.HOME} replace />} />
     </Routes>
   </AppProviders>
 )
